@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="R6 Searching System">
+</p>
+
 # R6 Searching System
 
 A Roblox R6 searching interaction resource featuring character positioning and custom roleplay animations.
